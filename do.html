@@ -118,7 +118,7 @@
       const taskText = taskInput.value.trim();
       const dueDate = dueDateInput.value;
 
-      if (taskText === '') return;
+      if (taskText === '' || dueDate === '') return;
 
       const li = document.createElement('li');
       const taskDiv = document.createElement('div');
